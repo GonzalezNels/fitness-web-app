@@ -124,3 +124,60 @@ MuscleMode Lite is a simple workout planner that generates daily routines based 
 4. **Exercise Detail**
 5. **History**
 6. **Settings**
+
+   # 🚀 Build Sprint 1 – Progress (Unit 9)
+
+## ✅ Completed User Stories (Sprint 1)
+
+- [x] User can select workout mode (Gym / Home / No Equipment)
+- [x] User can select workout focus (Full Body, Upper, Lower, etc.)
+- [x] User can generate a workout list based on their selections
+- [x] User can view today’s workout (list of exercises with sets/reps)
+- [x] User can tap an exercise to view basic details
+- [ ] User can mark exercises as completed
+- [ ] User can view workout history
+- [ ] User can adjust default settings
+
+*(Only check off what you actually built — update these as you complete features.)*
+
+---
+
+## 🎥 Sprint 1 Demo Videos / GIFs
+
+> Add a short GIF or screen recording for each screen built in Sprint 1.
+
+
+![final5](https://github.com/user-attachments/assets/34d5d2e0-1b97-4622-bfa7-a083c6a3a681)
+
+
+---
+
+## 📌 Sprint 2 Planning (Next Unit)
+
+For Sprint 2, we created a new milestone and added the following issues to the Project Board:
+
+- Add ability to mark exercises as completed
+- Save completed workouts to history
+- Build simple History screen UI
+- Add Settings screen functionality (default equipment/difficulty)
+- Polish Today’s Workout UI (icons, spacing, design)
+- Add navigation polish & UX improvements
+- Implement difficulty logic (Beginner / Intermediate)
+
+All issues have been:
+- Created  
+- Assigned to team members  
+- Added to the Project Board  
+- Linked to the **Sprint 2 milestone**  
+
+---
+
+## 🧠 Debugging & AI Usage
+
+During Sprint 1, AI was used to:
+- Debug SwiftUI navigation errors
+- Fix state management issues passing workout data between screens
+- Resolve layout issues in Today’s Workout and Exercise Detail screens
+- Clarify logic for filtering exercises based on mode and focus
+
+AI contributed as a debugging assistant and learning tool, not as a code generator for the entire project.
