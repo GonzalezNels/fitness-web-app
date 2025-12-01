@@ -181,3 +181,33 @@ During Sprint 1, AI was used to:
 - Clarify logic for filtering exercises based on mode and focus
 
 AI contributed as a debugging assistant and learning tool, not as a code generator for the entire project.
+
+# 🚀 Build Sprint 2 – Progress & Demo Day Prep (Unit 9)
+
+## ✅ Completed User Stories (Sprint 2)
+
+- [x] User can mark exercises as completed
+- [x] User can see updated visual feedback when an exercise is marked complete
+- [x] User can navigate through the full workout flow without errors
+- [ ] User can view workout history
+- [ ] User can adjust default settings
+- [ ] User can save completed workouts (WIP for next sprint)
+
+
+# 🎬 Demo Day Practice Video (Unit 10)
+
+As part of Demo Day preparation, we created a **2–4 minute narrated walkthrough** of the current MuscleMode Lite progress.  
+
+This demo video covers:
+- Overall app flow  
+- Mode selection  
+- Workout focus selection  
+- Generated workout list  
+- Exercise details  
+- Exercise completion interaction  
+- What features are still in progress  
+- A brief roadmap for the final project  
+
+👉 **Watch the Demo Day Practice Video:**  
+**[https://youtu.be/](https://www.youtube.com/watch?v=9unlkQqSwMU)**
+
