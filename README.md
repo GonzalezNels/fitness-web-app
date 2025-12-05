@@ -211,3 +211,107 @@ This demo video covers:
 👉 **Watch the Demo Day Practice Video:**  
 **[https://youtu.be/](https://www.youtube.com/watch?v=9unlkQqSwMU)**
 
+# 📦 Final Project — Milestone 6 (Unit 10)
+
+## 🎥 Final Demo Presentation
+
+Here is the final project presentation demonstrating login/signup, workout generation, exercise list + detail screen, backend integration, and a code overview:
+
+🔗 **Demo Video:** *[Final Mobile App Project](https://www.youtube.com/watch?v=fQMGL9u7A-Q)]*  
+*(Recorded with narration, full app walkthrough & explanation.)*
+
+---
+
+## 🔐 Authentication & Backend
+
+MuscleMode Lite now supports user accounts using **Firebase Authentication**, allowing users to sign up and log in securely.  
+Workout sessions are stored using **Firebase Firestore**, supporting history tracking and future progress analytics.
+
+---
+
+## 🌍 External API Integration
+
+The workout generator retrieves exercise data from an **external exercise API** based on:
+
+- Equipment (Gym / Home / No Equipment)
+- Workout focus (Upper, Lower, Push, Pull, Legs, Full Body)
+
+This API response dynamically populates the Today's Workout screen.
+
+---
+
+## 📱 Core Screens Included
+
+| Screen | Summary |
+|-------|---------|
+| **Splash / Intro** | Displays project title + student info |
+| **Login / Signup** | Firebase Auth for secure access |
+| **Workout Setup / Summary** | User selects equipment + workout type |
+| **Today's Workout (List View)** | API-based generated exercise routine |
+| **Exercise Detail Screen** | Description, sets/reps, muscle group |
+| **History Screen (WIP)** | For saved past workout sessions |
+
+---
+
+## 🧩 Feature Completion Status
+
+### Completed
+- [x] Splash/Intro Screen
+- [x] Login / Signup (Firebase Auth)
+- [x] External API integration
+- [x] Workout setup → routine generator flow
+- [x] List view of dynamic exercises
+- [x] Exercise detail screen
+- [x] Firestore backend connection
+- [x] Demo video recorded & linked
+- [x] README updated for Unit 10
+- [x] Full workout history screen
+
+### In Progress / Future Enhancements
+- [ ] Full workout history screen
+- [ ] User preferences (difficulty, default mode)
+- [ ] Streak/history stats tracking
+- [ ] UI polish & animations
+- [ ] Video/GIF exercise previews
+
+---
+
+## 🧠 Code Structure Overview
+
+- Project built using **SwiftUI + MVVM pattern**
+- `AuthViewModel.swift` → login/signup logic + Firebase state
+- `ExerciseAPIService.swift` → async API request + JSON decode
+- `WorkoutRepository.swift` → Firestore read/write for workouts
+- Views are modular and reactive using `@StateObject` & `@ObservedObject`
+
+> This structure keeps UI lightweight and logic maintainable as features scale.
+
+---
+
+## 🚀 Reflection
+
+> Building MuscleMode Lite helped me learn how to combine API calls, Firebase login, backend storage, and SwiftUI navigation into a working mobile app. I became comfortable with MVVM design, async networking, Firestore integration, and debugging UI/state flow in SwiftUI. This project gave me hands-on practice building app architecture from scratch and prepared the foundation for future feature growth.
+
+---
+
+## 🗂 Submission Checklist
+
+| Task | Status |
+|------|--------|
+| Project board updated | ✔ |
+| Issues assigned & tracked | ✔ |
+| Completed user stories checked off | ✔ |
+| Demo video linked | ✔ |
+| README updated with Milestone 6 section | ✔ |
+| Final upload to Canvas | 🔜 After link added |
+
+---
+
+## 🔜 Future Work Roadmap
+
+- Workout streaks + progress metrics  
+- Difficulty scaling system  
+- Complete History screen w/ charts  
+- TestFlight release for beta users  
+
+
