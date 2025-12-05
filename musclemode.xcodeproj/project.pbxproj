@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A4EFE0B02EE3506F00BE99B7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A4EFE0AF2EE3506F00BE99B7 /* FirebaseAuth */; };
+		A4EFE0B22EE3507B00BE99B7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A4EFE0B12EE3507B00BE99B7 /* FirebaseFirestore */; };
+		A4EFE0B42EE3508500BE99B7 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A4EFE0B32EE3508500BE99B7 /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A4EFE0712EE3428800BE99B7 /* musclemode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = musclemode.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A4EFE0B02EE3506F00BE99B7 /* FirebaseAuth in Frameworks */,
+				A4EFE0B42EE3508500BE99B7 /* FirebaseCore in Frameworks */,
+				A4EFE0B22EE3507B00BE99B7 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +42,7 @@
 			isa = PBXGroup;
 			children = (
 				A4EFE0732EE3428800BE99B7 /* musclemode */,
+				A4EFE0AE2EE3506F00BE99B7 /* Frameworks */,
 				A4EFE0722EE3428800BE99B7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +53,13 @@
 				A4EFE0712EE3428800BE99B7 /* musclemode.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A4EFE0AE2EE3506F00BE99B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +82,9 @@
 			);
 			name = musclemode;
 			packageProductDependencies = (
+				A4EFE0AF2EE3506F00BE99B7 /* FirebaseAuth */,
+				A4EFE0B12EE3507B00BE99B7 /* FirebaseFirestore */,
+				A4EFE0B32EE3508500BE99B7 /* FirebaseCore */,
 			);
 			productName = musclemode;
 			productReference = A4EFE0712EE3428800BE99B7 /* musclemode.app */;
@@ -94,6 +114,9 @@
 			);
 			mainGroup = A4EFE0682EE3428800BE99B7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A4EFE0AD2EE3504400BE99B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A4EFE0722EE3428800BE99B7 /* Products */;
 			projectDirPath = "";
@@ -320,6 +343,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A4EFE0AD2EE3504400BE99B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A4EFE0AF2EE3506F00BE99B7 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4EFE0AD2EE3504400BE99B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A4EFE0B12EE3507B00BE99B7 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4EFE0AD2EE3504400BE99B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		A4EFE0B32EE3508500BE99B7 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4EFE0AD2EE3504400BE99B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A4EFE0692EE3428800BE99B7 /* Project object */;
 }
