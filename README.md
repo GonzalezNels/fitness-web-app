@@ -292,20 +292,7 @@ This API response dynamically populates the Today's Workout screen.
 
 > Building MuscleMode Lite helped me learn how to combine API calls, Firebase login, backend storage, and SwiftUI navigation into a working mobile app. I became comfortable with MVVM design, async networking, Firestore integration, and debugging UI/state flow in SwiftUI. This project gave me hands-on practice building app architecture from scratch and prepared the foundation for future feature growth.
 
----
 
-## 🗂 Submission Checklist
-
-| Task | Status |
-|------|--------|
-| Project board updated | ✔ |
-| Issues assigned & tracked | ✔ |
-| Completed user stories checked off | ✔ |
-| Demo video linked | ✔ |
-| README updated with Milestone 6 section | ✔ |
-| Final upload to Canvas | 🔜 After link added |
-
----
 
 ## 🔜 Future Work Roadmap
 
