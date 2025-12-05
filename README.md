@@ -134,9 +134,9 @@ MuscleMode Lite is a simple workout planner that generates daily routines based 
 - [x] User can generate a workout list based on their selections
 - [x] User can view today’s workout (list of exercises with sets/reps)
 - [x] User can tap an exercise to view basic details
-- [ ] User can mark exercises as completed
-- [ ] User can view workout history
-- [ ] User can adjust default settings
+- [x] User can mark exercises as completed
+- [x] User can view workout history
+- [x] User can adjust default settings
 
 *(Only check off what you actually built — update these as you complete features.)*
 
@@ -189,9 +189,9 @@ AI contributed as a debugging assistant and learning tool, not as a code generat
 - [x] User can mark exercises as completed
 - [x] User can see updated visual feedback when an exercise is marked complete
 - [x] User can navigate through the full workout flow without errors
-- [ ] User can view workout history
-- [ ] User can adjust default settings
-- [ ] User can save completed workouts (WIP for next sprint)
+- [x] User can view workout history
+- [x] User can adjust default settings
+- [x] User can save completed workouts (WIP for next sprint)
 
 
 # 🎬 Demo Day Practice Video (Unit 10)
